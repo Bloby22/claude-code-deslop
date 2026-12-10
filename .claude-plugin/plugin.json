@@ -1,0 +1,13 @@
+{
+  "name": "code-deslop",
+  "version": "0.1.0",
+  "description": "Guides Claude to write plain, direct, human-sounding text without typical AI phrasing.",
+  "author": {
+    "name": "Bloby22",
+    "url": "https://github.com/Bloby22/claude-code-deslop"
+  },
+  "homepage": "https://github.com/Bloby22/claude-code-deslop",
+  "repository": "https://github.com/Bloby22/claude-code-deslop",
+  "license": "MIT",
+  "keywords": ["writing", "style", "prose", "editing", "humanize"]
+}
