@@ -1,0 +1,14 @@
+{
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "echo 'Write plain, direct prose. Lead with the answer. No filler openers or closers, no inflated vocabulary, no unnecessary headers or bullets. Follow the deslop skill.'"
+          }
+        ]
+      }
+    ]
+  }
+}
