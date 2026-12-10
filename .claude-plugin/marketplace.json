@@ -1,0 +1,11 @@
+{
+  "name": "code-deslop-marketplace",
+  "owner": { "name": "Bloby22" },
+  "plugins": [
+    {
+      "name": "code-deslop",
+      "source": "./",
+      "description": "Plain, human-sounding writing without AI-style phrasing"
+    }
+  ]
+}
